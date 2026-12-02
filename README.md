@@ -35,6 +35,10 @@
   <strong>English</strong> · <a href="./README.zh-CN.md">简体中文</a>
 </p>
 
+<p align="center">
+  If you find this project useful, please give it a <a href="https://github.com/geoearth-dev/admin-platform">⭐ Star</a>. Thank you for your support!
+</p>
+
 ---
 
 ## Overview
@@ -97,7 +101,7 @@ admin-platform/
 │   └── admin-generator/          # Code generation
 ├── admin-ui/                     # Vue frontend
 ├── sql/                          # Database initialization snapshot
-├── admin-docs/                   # Website, documentation, and shared images in public/images
+├── admin-docs/                   # Website and documentation
 ├── pom.xml                       # Maven aggregation and dependency management
 └── README.md
 ```
@@ -171,7 +175,7 @@ Run these commands in `admin-ui`. Available scripts are defined in [package.json
 
 ## Documentation and Contributing
 
-See the [project documentation](https://admin-docs.geoearth.dev) and [frontend README](./admin-ui/README.md) for further development details.
+See the [project documentation](https://admin.geoearth.dev/guide/) and [frontend README](./admin-ui/README.md) for further development details.
 
 [Issues](https://github.com/geoearth-dev/admin-platform/issues) and [pull requests](https://github.com/geoearth-dev/admin-platform/pulls) are welcome. For bug reports, include your environment, reproduction steps, and relevant logs. For code changes, describe the purpose and how you verified them.
 

@@ -35,6 +35,10 @@
   <a href="./README.md">English</a> · <strong>简体中文</strong>
 </p>
 
+<p align="center">
+  如果这个项目对你有帮助，欢迎点个 <a href="https://github.com/geoearth-dev/admin-platform">⭐ Star</a>，感谢你的支持！
+</p>
+
 ---
 
 ## 项目介绍
@@ -98,7 +102,7 @@ admin-platform/
 │   └── admin-generator/          # 代码生成
 ├── admin-ui/                     # Vue 前端
 ├── sql/                          # 数据库初始化快照
-├── admin-docs/                   # 官网与文档，public/images 存放共用图片
+├── admin-docs/                   # 官网与文档
 ├── pom.xml                       # Maven 聚合与依赖管理
 └── README.md
 ```
@@ -174,7 +178,7 @@ npm run dev
 
 ## 文档与参与
 
-开发说明可从 [项目文档](https://admin-docs.geoearth.dev) 和 [前端 README](./admin-ui/README.zh-CN.md) 继续阅读。
+开发说明可从 [项目文档](https://admin.geoearth.dev/zh/guide/) 和 [前端 README](./admin-ui/README.zh-CN.md) 继续阅读。
 
 欢迎通过 [Issues](https://github.com/geoearth-dev/admin-platform/issues)
 反馈问题或提出建议，也欢迎提交 [Pull Request](https://github.com/geoearth-dev/admin-platform/pulls)

@@ -9,7 +9,7 @@ export const ADMIN_GITHUB_URL = 'https://github.com/geoearth-dev/admin-platform'
 /**
  * @zh_CN 文档地址
  */
-export const ADMIN_DOC_URL = 'https://admin-docs.geoearth.dev';
+export const ADMIN_DOC_URL = 'https://admin.geoearth.dev/guide/';
 
 /**
  * @zh_CN 浅色背景 Logo
